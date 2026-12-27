@@ -37,8 +37,12 @@ I design and build end-to-end production software with a strong emphasis on **cl
 ### GitHub Activity & Contributions
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=MohammadAlamin99&show_icons=true&theme=transparent&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF&border_color=30363D&hide_title=false&count_private=true" alt="Mohammad Al Amin's GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadAlamin99&layout=compact&theme=transparent&title_color=58A6FF&text_color=8B949E&border_color=30363D&langs_count=6" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MohammadAlamin99&theme=transparent" alt="Mohammad Al Amin's GitHub Profile Summary" />
+</div>
+
+<div align="center">
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MohammadAlamin99&theme=transparent" alt="Mohammad Al Amin's GitHub Stats" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MohammadAlamin99&theme=transparent" alt="Top Languages" />
 </div>
 
 <div align="center">
