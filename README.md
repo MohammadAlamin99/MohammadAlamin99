@@ -37,14 +37,6 @@ I design and build end-to-end production software with a strong emphasis on **cl
 ### GitHub Activity & Contributions
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohammadAlamin99/MohammadAlamin99/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MohammadAlamin99/MohammadAlamin99/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/MohammadAlamin99/MohammadAlamin99/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</div>
-
-<div align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=MohammadAlamin99&show_icons=true&theme=transparent&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF&border_color=30363D&hide_title=false&count_private=true" alt="Mohammad Al Amin's GitHub Stats" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadAlamin99&layout=compact&theme=transparent&title_color=58A6FF&text_color=8B949E&border_color=30363D&langs_count=6" alt="Top Languages" />
 </div>
