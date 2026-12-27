@@ -25,12 +25,33 @@
 
 ### About Me
 
-I design and build end-to-end production software with a strong emphasis on **clean architecture**, **type safety**, and **real-world scalability**. Over the past year alone, I have shipped **2,200+ contributions** across full-stack web platforms, multi-tenant SaaS applications, e-commerce tools, and cross-platform mobile apps.
+I design and build end-to-end production software with a strong emphasis on **clean architecture**, **type safety**, and **real-world scalability**. Over the past year alone, I have shipped **2,260+ contributions** across full-stack web platforms, multi-tenant SaaS applications, e-commerce tools, and cross-platform mobile apps.
 
 - **Current Focus:** Multi-tenant SaaS platforms, AI-integrated workflows, and resilient backend systems
 - **Core Stack:** TypeScript, Next.js, NestJS, React, React Native, Node.js, PostgreSQL, MongoDB
 - **Engineering Interests:** System Design, Scalable APIs, Performance Optimization, and Developer Experience
 - **Availability:** Open to Full-Stack / Backend Engineering roles and impactful technical collaborations
+
+---
+
+### GitHub Activity & Contributions
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohammadAlamin99/MohammadAlamin99/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MohammadAlamin99/MohammadAlamin99/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/MohammadAlamin99/MohammadAlamin99/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=MohammadAlamin99&show_icons=true&theme=transparent&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF&border_color=30363D&hide_title=false&count_private=true" alt="Mohammad Al Amin's GitHub Stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadAlamin99&layout=compact&theme=transparent&title_color=58A6FF&text_color=8B949E&border_color=30363D&langs_count=6" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=MohammadAlamin99&theme=transparent&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=30363D&border=30363D" alt="GitHub Streak" />
+</div>
 
 ---
 
@@ -66,19 +87,6 @@ I design and build end-to-end production software with a strong emphasis on **cl
 | [**InventoryManagementApp**](https://github.com/MohammadAlamin99/InventoryManagementApp) | JavaScript, Full-Stack | Stock tracking and inventory control system designed for streamlined product management. |
 
 > *Note: Much of my recent work involves private production SaaS, multi-tenant, and AI platforms. Feel free to reach out for architecture walkthroughs or live demos.*
-
----
-
-### GitHub Overview
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MohammadAlamin99&show_icons=true&theme=transparent&title_color=58A6FF&text_color=8B949E&icon_color=58A6FF&border_color=30363D&hide_title=false&count_private=true" alt="Mohammad Al Amin's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammadAlamin99&layout=compact&theme=transparent&title_color=58A6FF&text_color=8B949E&border_color=30363D&langs_count=6" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=MohammadAlamin99&theme=transparent&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=30363D&border=30363D" alt="GitHub Streak" />
-</div>
 
 ---
 
